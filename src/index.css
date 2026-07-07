@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Sarabun", "Noto Sans Thai", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Noto Sans Thai", "Plus Jakarta Sans", "Sarabun", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  background-color: #fbf8ff;
+  color: #1a1b22;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom soft shadow */
+.soft-shadow {
+  box-shadow: 0 4px 20px -2px rgba(0, 102, 138, 0.05), 0 2px 8px -1px rgba(0, 0, 0, 0.03);
+}
+
+.glow-shadow {
+  box-shadow: 0 10px 30px -5px rgba(0, 102, 138, 0.2);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #fbf8ff;
+}
+::-webkit-scrollbar-thumb {
+  background: #bdc8d1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00668a;
+}
